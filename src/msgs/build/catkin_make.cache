@@ -1,0 +1,2 @@
+Perception:Planning
+-DCATKIN_DEVEL_PREFIX=/home/wmd/P2P_fast_try25a/P2P_fast_try/P2P_fast/src/msgs/devel -DCMAKE_INSTALL_PREFIX=/home/wmd/P2P_fast_try25a/P2P_fast_try/P2P_fast/src/msgs/install -G Unix Makefiles

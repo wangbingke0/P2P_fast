@@ -1,0 +1,8 @@
+prefix=/home/nvidia/Perception/src/obj_msgs/build/devel
+
+Name: obj_msgs
+Description: Description of obj_msgs
+Version: 0.0.0
+Cflags: -I/home/nvidia/Perception/src/obj_msgs/build/devel/include
+Libs: -L${prefix}/lib 
+Requires: 

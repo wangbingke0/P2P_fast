@@ -1,0 +1,31 @@
+(cl:defpackage planning_msgs-msg
+  (:use )
+  (:export
+   "<OBSTACLE>"
+   "OBSTACLE"
+   "<OBSTACLELIST>"
+   "OBSTACLELIST"
+   "<OBSTACLELIST_TRACKING>"
+   "OBSTACLELIST_TRACKING"
+   "<OBSTACLE_TRACKING>"
+   "OBSTACLE_TRACKING"
+   "<POSE2DSTAMPED>"
+   "POSE2DSTAMPED"
+   "<CAR_INFO>"
+   "CAR_INFO"
+   "<CAR_PATH>"
+   "CAR_PATH"
+   "<HYBRID_ASTAR_PATH>"
+   "HYBRID_ASTAR_PATH"
+   "<HYBRID_ASTAR_PATH_POINT>"
+   "HYBRID_ASTAR_PATH_POINT"
+   "<HYBRID_ASTAR_PATHS>"
+   "HYBRID_ASTAR_PATHS"
+   "<PATH>"
+   "PATH"
+   "<PATH_POINT>"
+   "PATH_POINT"
+   "<POINT>"
+   "POINT"
+  ))
+

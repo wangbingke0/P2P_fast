@@ -1,0 +1,2 @@
+ndt_omp-master:ugv_position
+-DCMAKE_BUILD_TYPE=RelWithDebInfo -DCATKIN_DEVEL_PREFIX=/home/wbk/dongbeidaxue/P2P_fast/src/NDT_workspace/devel -DCMAKE_INSTALL_PREFIX=/home/wbk/dongbeidaxue/P2P_fast/src/NDT_workspace/install -G Unix Makefiles

@@ -1,0 +1,8 @@
+prefix=/home/wbk/dongbeidaxue/P2P_fast_try1026/P2P_fast/devel
+
+Name: object_tracking
+Description: Description of object_tracking
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: message_generation std_msgs message_runtime sensor_msgs

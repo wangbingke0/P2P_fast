@@ -1,0 +1,8 @@
+prefix=/home/wbk/dongbeidaxue/P2P_fast_try1026/P2P_fast/devel
+
+Name: play_path
+Description: Description of play_path
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: pcl_ros roscpp rospy sensor_msgs std_msgs geometry_msgs message_runtime message_generation

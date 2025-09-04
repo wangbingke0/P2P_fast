@@ -1,0 +1,8 @@
+prefix=/home/wbk/dongbeidaxue/P2P_fast_try1026/P2P_fast/install
+
+Name: lattice
+Description: Description of lattice
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,9 @@
+<launch>
+    <node pkg="ugv_position" type="ugv_position"    name="ugv_position1"    output="screen">
+    
+    </node>
+    <!-- <node pkg="rviz" type="rviz" name="rviz2" args="-d $(find ugv_position)/launch/11.rviz" /> -->
+    <node pkg="rviz" type="rviz" name="rviz2" args="-d $(find object_tracking)/rviz_config/111.rviz" />
+
+    <!--<node name="player" pkg="rosbag" type="play" args="/home/wxz/Downloads/2020-01-06-17-22-00(1)/2020-01-06-17-22-00.bag" />-->
+</launch>

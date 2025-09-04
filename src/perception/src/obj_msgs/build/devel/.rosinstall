@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/nvidia/Perception/src/obj_msgs/build/devel/setup.sh

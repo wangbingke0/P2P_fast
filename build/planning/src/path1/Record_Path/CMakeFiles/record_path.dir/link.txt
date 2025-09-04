@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -std=c++14 -O3 -DNDEBUG  -shared -Wl,-soname,librecord_path.so -o /home/wbk/dongbeidaxue/P2P_fast_try1026/P2P_fast/devel/lib/librecord_path.so CMakeFiles/record_path.dir/src/record_path.cpp.o 

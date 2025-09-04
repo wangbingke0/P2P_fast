@@ -1,0 +1,2 @@
+hybrid_astar_path_point[] single_path
+int32 direct

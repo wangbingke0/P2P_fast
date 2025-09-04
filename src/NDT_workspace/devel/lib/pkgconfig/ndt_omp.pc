@@ -1,0 +1,8 @@
+prefix=/home/wbk/dongbeidaxue/P2P_fast/P2P/src/NDT_workspace/devel
+
+Name: ndt_omp
+Description: Description of ndt_omp
+Version: 0.0.0
+Cflags: -I/home/wbk/dongbeidaxue/P2P_fast/P2P/src/NDT_workspace/src/ndt_omp-master/include
+Libs: -L${prefix}/lib -lndt_omp
+Requires: 

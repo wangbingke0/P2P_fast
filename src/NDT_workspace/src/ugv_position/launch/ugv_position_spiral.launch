@@ -1,0 +1,7 @@
+<launch>
+    <node pkg="ugv_position" type="ugv_position"    name="ugv_position"    output="screen">
+    <param name="way" type="string" value="spiral" />
+    </node>
+    <node pkg="rviz" type="rviz" name="rviz" args="-d $(find ugv_position)/launch/default2.rviz" />
+    <!--<node name="player" pkg="rosbag" type="play" args="/home/wxz/Downloads/2020-01-06-17-22-00(1)/2020-01-06-17-22-00.bag" />-->
+</launch>

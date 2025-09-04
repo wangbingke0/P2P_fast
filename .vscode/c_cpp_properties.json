@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "browse": {
+                "databaseFilename": "${default}",
+                "limitSymbolsToIncludedHeaders": false
+            },
+            "includePath": [
+                "/opt/ros/noetic/include/**",
+
+                "/home/nvidia/P2P_fast_try/P2P_fast/devel/include**",
+                "/home/nvidia/P2P_fast_try/P2P_fast/src/a_star/src/a_star/include/**",
+                "/home/nvidia/P2P_fast_try/P2P_fast/devel/include/**",
+                "/home/nvidia/P2P_fast_try/P2P_fast/src/NDT_workspace/src/ugv_position/include/**",
+                "/home/nvidia/P2P_fast_try/P2P_fast/src/NDT_workspace/src/object_tracking/include/**",
+                "/usr/include/**",
+                "/home/nvidia/P2P_fast_try/P2P_fast/src/perception/src/object_tracking/include/**",
+                "/usr/include/pcl-1.10/**"
+            ],
+            "name": "ROS",
+            "intelliSenseMode": "gcc-x64",
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "gnu11",
+            "cppStandard": "c++14",
+            "compileCommands": ""
+        }
+    ],
+    "version": 4
+}

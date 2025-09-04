@@ -1,0 +1,8 @@
+prefix=/home/wbk/dongbeidaxue/卡尔曼滤波/eskf/devel
+
+Name: eskf
+Description: Description of eskf
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

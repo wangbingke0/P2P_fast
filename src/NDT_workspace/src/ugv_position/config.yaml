@@ -1,0 +1,108 @@
+# 小车配准位置
+INIT_X2_: 1.0
+INIT_Y2_: 0.35
+INIT_YAW2_: 0
+
+INIT_X_: 0.0
+INIT_Y_: 0.0
+INIT_YAW_: 0.0
+
+# 运动控制相关
+GTXANGLE_: 2.5
+car_speed_: 400
+delta_angle_: 25
+
+# Frenet 相关 frenet_step == boundary_offset for autocharge
+spiral_step_: 0.8
+frenet_step_: 0.5
+
+# 障碍物相关
+obstacle_detection_angle_: 60
+collision_detection_radius_for_dynamic_barrier_: 1.2
+collision_detection_radius_for_dynamic_barrier_avoid_: 1.0
+T_set_: 10
+T_set_avoid_: 2
+T_max_: 9
+
+# ultrasonic sensor
+ultrasonic_front_and_back_: 15.0
+ultrasonic_left_and_right_: 15.0
+
+# 巡检/充电停车区域尺寸
+stop_zone_size_: 0.25
+
+turning_idx_ : 5
+
+# 充电点
+autocharge_x_: 7.56589 
+autocharge_y_: 7.43339
+charge_dis_y_: -2.0
+charge_dis_x_: 0.0
+charge_degree_: 1.2413
+
+# autocharge_x_: 0.302378 
+# autocharge_y_: 7.48582
+# charge_dis_y_: -2.0
+# charge_dis_x_: 0.0
+# charge_degree_: 179.79
+
+# autocharge_x_: 5.59017 
+# autocharge_y_: 11.8813
+# charge_dis_y_: -2.0
+# charge_dis_x_: 0.0
+# charge_degree_: 91.24
+
+# autocharge_x_: 5.50788 
+# autocharge_y_: 2.66825
+# charge_dis_y_: -2.0
+# charge_dis_x_: 0.0
+# charge_degree_: -89.23
+
+# 进入P控制距离
+P_Controller_Dis_: 3.5
+Terminal_Dis_: 0.45
+# 過濾地面點雲和漂移點雲
+filter_dis_: -0.45
+# 搜索點的矩形框移動距離 
+search_boundary_move_dis_: 0.0
+# 車與點雲的距離
+car_barrier_dis_: 0.1
+# 车与线的旋转角
+car_rotate_angle_: 10
+car_dock_angle_: 1.0
+
+g_frame_: 1
+
+imu_to_lidar_: 0.04
+
+SOC_for_charging_ : 20
+SOC_quit_charging_ : 60
+
+# frenet class
+T_SET_MAX_: 20
+T_SET_MID_: 15
+T_SET_MIN_: 10
+T_SET_AVOID_: 2
+PURSUIT_POINT_INDEX_MAX_: 10
+PURSUIT_POINT_INDEX_MID_: 6
+PURSUIT_POINT_INDEX_MIN_: 4
+FIXED_BARRIER_RADIUS_: 1.2
+DYNAMIC_BARRIER_RADIUS_: 1.
+FIXED_BARRIER_RADIUS_AVOID_: 0.4
+DYNAMIC_BARRIER_RADIUS_AVOID_: 0.5
+MAX_TURNING_ANGLE_: 1.570796
+MAX_CURVATURE_: 2.0
+MIN_ROAD_WIDTH_: -2.5
+MAX_ROAD_WIDTH_: 2.5
+ROAD_WIDTH_STEP_: 0.5
+ROAD_WIDTH_STEP_AVOID_: 0.2
+TIME_STEP_: 0.5
+
+UGV_DEBUG_: 1
+IMG_DUBUG_: 0
+POS_PATH_: "pos.txt"
+TRAJECTORY_PATH_: "trajectory.txt"
+LANELINE_PATH_: "laneline.txt"
+PCD_PATH: "dianti.pcd"
+OBSTACLE_PCD_PATH: "dianti1.pcd"
+ASTAR_PCD_PATH: "dianti_Astar.pcd"
