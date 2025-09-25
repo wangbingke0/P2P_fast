@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -std=c++14 -O3 -DNDEBUG  -shared -Wl,-soname,libgmock_main.so -o ../lib/libgmock_main.so CMakeFiles/gmock_main.dir/src/gmock_main.cc.o  -Wl,-rpath,/home/wbk/dongbeidaxue/4_28/P2P_fast/src/BasicControlBus_ws/src/basic_control/build/gtest/lib ../lib/libgmock.so ../lib/libgtest.so -lpthread 

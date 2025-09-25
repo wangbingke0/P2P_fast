@@ -1,0 +1,20 @@
+// 开灯
+void light_on(httpclient_t ct)
+{
+    char *stat_point5 = (char *)"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<PTZAuxList version=\"2.0\" xmlns=\"http://www.isapi.org/ver20/XMLSchema\"><PTZAux><id>1</id><type>LIGHT</type><status>on</status></PTZAux>\r\n</PTZAuxList >";
+    if (httpClientPut(ct, (char *)"/ISAPI/PTZCtrl/channels/1/auxcontrols", stat_point5))
+    {
+        // printf("%s\r\n", ct->httpBuf);
+        httpClearConn(ct);
+    }
+}
+// 关灯
+void light_off(httpclient_t ct)
+{
+    char *stat_point5 = (char *)"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<PTZAuxList version=\"2.0\" xmlns=\"http://www.isapi.org/ver20/XMLSchema\"><PTZAux><id>1</id><type>LIGHT</type><status>off</status></PTZAux>\r\n</PTZAuxList >";
+    if (httpClientPut(ct, (char *)"/ISAPI/PTZCtrl/channels/1/auxcontrols", stat_point5))
+    {
+        // printf("%s\r\n", ct->httpBuf);
+        httpClearConn(ct);
+    }
+}

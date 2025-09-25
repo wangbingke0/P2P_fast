@@ -70,7 +70,7 @@ struct StateNode {
     StateNode *parent_node_;
     typedef StateNode *Ptr;
 
-    VectorVec4d intermediate_states_;
+    VectorVec4d intermediate_states_; //存放父节点到当前节点的完整运动轨迹
 };
 
 #endif //HYBRID_A_STAR_STATE_NODE_H

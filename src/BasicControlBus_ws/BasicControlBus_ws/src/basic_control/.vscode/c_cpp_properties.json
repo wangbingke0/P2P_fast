@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/opt/ros/noetic/include/**",
+        "/home/nvidia/P2P_fast/P2P/src/BasicControlBus_ws/src/basic_control/include/**",
+        "/home/wmd/P2P_fast3_28_best/P2P_fast3_28/P2P_fast/src/BasicControlBus_ws/src/basic_control/include/**",
+        "/home/wbk/dongbeidaxue/4_28/P2P_fast/devel/include/**",
+        "/home/wbk/dongbeidaxue/4_28/P2P_fast/src/BasicControlBus_ws/src/basic_control/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

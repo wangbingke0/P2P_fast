@@ -1,0 +1,2 @@
+basic_control
+-DCATKIN_DEVEL_PREFIX=/home/wmd/P2P_fast_s/P2P_fast/src/BasicControlBus_ws/BasicControlBus_ws/devel -DCMAKE_INSTALL_PREFIX=/home/wmd/P2P_fast_s/P2P_fast/src/BasicControlBus_ws/BasicControlBus_ws/install -G Unix Makefiles

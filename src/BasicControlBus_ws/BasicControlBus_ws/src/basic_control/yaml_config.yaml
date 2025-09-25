@@ -1,0 +1,76 @@
+# # ZQC
+# ##########uc1#########
+# # 单独设置uc工作状态 为使能(4) 激活(8)
+# # 11100101 拉起手刹
+# uc_work_mode: 229
+# # 01100101 放下手刹
+# # uc_work_mode: 101
+# # 设置档位
+# # 00101000
+# Gear_information: 40
+# # 分辨率: 0.4%/Bit; 偏移: 0; 范围: 0-100%   设置为油门的20%
+# accelerator_pedal_opening: 0
+# # 分辨率: 0.4%/Bit; 偏移: 0; 范围: 0-100%   正常不设刹车开度
+# brake_opening: 0
+
+# ##########uc2#######
+# # uc控制eps请求 1，uc请求控制eps有效性:1 有效
+# # 固定写法
+# uc_control_eps: 3
+# # 请求方向盘转向角度
+# # 分辨率:0.1deg/bit;偏移量:-1575deg;范围:-720deg~720deg  数值范围0~14400
+# # 左转90度
+# # Steering_wheel_turn_angle: 16650
+# # Steering_wheel_turn_angle: 14850
+# Steering_wheel_turn_angle: 15750
+# # 请求控制 EPS 目标转角速度  分辨率:4deg/s/bit;偏移量:0;范围:0~1016deg/s 数值范围0~254
+# # 135*4速度设置为540deg/s
+# # 就是控制方向盘转向角速度
+# control_eps_turn_angle_speed: 60
+
+# ##########uc3#########
+# # 示廓灯 左右转向灯 4左转，8右转
+# # 10010111
+# Light_control_signal_1: 0
+# # 除喇叭外，所有灯打开
+# # 11010000
+# Light_control_signal_2: 0
+# # 车门控制 4打开
+# door: 0
+# # 空调控制
+# # 0001101 高速制冷
+# airconditioner: 0
+# # airconditioner: 13
+# # 温度设定 0~255 温度值 -40~215
+# Temperature: 56
+# 小车
+
+#MPC
+T: 0.1
+Np: 40
+Nc: 20
+row: 100
+u_bound1: 0.5
+u_bound2: 0.35
+delta1: 0.2
+delta2: 0.3
+Q_a: 1
+R_a: 2
+
+#LQR
+Q_x: 2
+Q_y: 2
+Q_yaw: 1
+R_v: 1
+R_theta: 1.5
+
+predict_time_control: 0.01
+
+## best_LQR.1
+# Q_x: 4
+# Q_y: 4
+# Q_yaw: 1
+# R_v: 8
+# R_theta: 400
+
+# dt: 1.3

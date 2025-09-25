@@ -342,7 +342,7 @@ Vec2i HybridAStar::Coordinate2MapGridIndex(const Vec2d &pt) const {
 //主要计算先是前向计算角度搜索，再离散计算车辆轨迹，加入邻居节点；后向同理
 void HybridAStar::GetNeighborNodes(const StateNode::Ptr &curr_node_ptr,
                                    std::vector<StateNode::Ptr> &neighbor_nodes) {
-    neighbor_nodes.clear();
+    neighbor_nodes.clear(); //清除上一个点的邻居节点
 
     //角度分支搜索 比如 -3 至 3 共 6 个
     for (int i = -steering_discrete_num_; i <= steering_discrete_num_; ++i) {
@@ -507,7 +507,7 @@ bool HybridAStar::Search(const Vec4d &start_state, const Vec4d &goal_state) {
     start_node_ptr->node_status_ = StateNode::IN_OPENSET;
     Vec4d start_state_4v;
     start_state_4v << start_state,0.0;
-    start_node_ptr->intermediate_states_.emplace_back(start_state_4v);  //中间节点，暂时不清楚原理
+    start_node_ptr->intermediate_states_.emplace_back(start_state_4v);  //每个节点都存储从父节点到当前节点的完整运动轨迹对于起始节点，它存储自己的状态作为轨迹的起点
     start_node_ptr->g_cost_ = 0.0;
     start_node_ptr->f_cost_ = ComputeH(start_node_ptr, goal_node_ptr);
 

@@ -1,0 +1,8 @@
+prefix=/usr/local
+
+Name: basic_control
+Description: Description of basic_control
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: roscpp rospy std_msgs sensor_msgs pcl_ros geometry_msgs
